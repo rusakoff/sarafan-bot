@@ -147,6 +147,15 @@ nav{gap:clamp(12px,2.1vw,30px)}nav a:last-child{border:0;padding:0}.hero-copy p{
 .revisit .investorNote,.creatorSpread .investorNote,.weekStory .investorNote{grid-column:1/-1}
 @media(max-width:850px){.investorNote{grid-template-columns:1fr;gap:6px}.weekStory .investorNote{margin-top:0}}
 @media(max-width:600px){.evidenceSteps{grid-template-columns:1fr;gap:10px}.evidenceSteps li{padding-left:12px;border-left:1px solid #ccb78e}.investorNote p{font-size:15px}.investorNote .investorFoot{font-size:14px}}
+.b2bLayout{display:grid;grid-template-columns:1.12fr .88fr;gap:clamp(24px,5vw,70px);align-items:center}
+.b2bLayout h2{font-size:clamp(29px,3.2vw,48px)}
+.b2bLayout p{margin:14px 0;color:var(--body)}
+.b2bSetup summary{width:fit-content;color:var(--green);font-weight:500;cursor:pointer}
+.b2bSetup ul{margin:10px 0 0;padding-left:22px;font-size:16px}
+.b2bLead{padding:clamp(20px,3vw,34px);border-radius:16px;background:#e8eee1;border-top:4px solid var(--green)}
+.b2bLead figcaption,.b2bLead dt{font-size:14px;color:var(--quiet)}.b2bLead h3{margin:8px 0 16px}
+.b2bLead dt{border-top:1px solid #c5d3c4;padding-top:10px}.b2bLead dd{margin:4px 0 12px;line-height:1.42}.b2bLead dd:last-child{margin-bottom:0}
+@media(max-width:680px){.b2bLayout{grid-template-columns:1fr;gap:18px}}
 </style></head>
 <body><a class="skip" href="#audiences">К выбору раздела</a><div class="roleBar" id="nachalo"><header class="wide" id="audiences"><a class="brand" href="#nachalo"><i class="sign" aria-hidden="true"></i>sarafan.bot</a><div class="roleTabs" role="tablist" aria-label="Для кого сервис">
   <button role="tab" id="tab-companies" aria-controls="companies" aria-selected="true">Компаниям</button>
@@ -164,7 +173,21 @@ nav{gap:clamp(12px,2.1vw,30px)}nav a:last-child{border:0;padding:0}.hero-copy p{
   <div><h3 id="insight-sms">Сколько заказов приносит рассылка?</h3>
   <p>Для проверки сравним две случайные группы прежних клиентов. Одной отправим SMS, вторую оставим для сравнения. Через месяц посчитаем новые оплаченные заказы по рекомендациям на 100 клиентов в каждой группе.</p></div>
 </aside>
-</div></section><div data-slot="offer"><section class="offerband section" id="offer" aria-labelledby="offerHeading">
+</div></section><section class="section b2bCalls" id="b2b-calls" aria-labelledby="b2bHeading">
+  <div class="narrow b2bLayout">
+    <div><h2 id="b2bHeading">Продаёте услуги бизнесу? Подключите бота для обзвона компаний</h2>
+      <p>Передайте боту sarafan.bot список компаний и расскажите, какую услугу предлагаете. Бот представится от вашего имени, уточнит, есть ли потребность, и предложит разговор с менеджером.</p>
+      <details class="b2bSetup"><summary>Что подготовить для подключения</summary>
+        <ul><li>Список компаний с рабочими телефонами.</li><li>Короткое описание услуги и вопросы, по которым вы определяете подходящую заявку.</li><li>Контакт менеджера, которому передавать заявки.</li></ul>
+      </details>
+    </div>
+    <figure class="b2bLead"><figcaption>Пример заявки после звонка</figcaption><h3>Обслуживание вентиляции для склада</h3>
+      <dl><dt>Что нужно</dt><dd>Подобрать подрядчика для склада площадью 3 000 м² до конца месяца.</dd>
+      <dt>О чём договорились</dt><dd>Начальник эксплуатации готов обсудить смету. Просит менеджера перезвонить завтра с 10 до 12.</dd></dl>
+    </figure>
+  </div>
+</section>
+<div data-slot="offer"><section class="offerband section" id="offer" aria-labelledby="offerHeading">
 <div class="narrow">
   <div class="offerIntro">
     <div><h2 id="offerHeading">Какую выплату предложить</h2>
